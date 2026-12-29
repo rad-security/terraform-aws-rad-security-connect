@@ -524,6 +524,7 @@ locals {
     "ssm:ListComplianceItems",
     "ssm:ListDocuments",
     "ssm:ListDocumentVersions",
+    "ssm:ListInventoryEntries",
     "ssm:ListTagsForResource",
     "states:DescribeStateMachine",
     "states:ListStateMachines",
